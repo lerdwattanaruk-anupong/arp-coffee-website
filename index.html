@@ -86,7 +86,6 @@
   ]
 }
     </script>
-    <link rel="preload" as="image" href="/assets/awards/arp-coffee-home-awards-hero.webp" type="image/webp" fetchpriority="high">
 </head>
 
 <body>
@@ -111,17 +110,53 @@
         </div>
     </nav>
 
-    <!-- Integrated Hero + Awards & Recognition -->
-    <header id="home" class="home-awards-hero" aria-label="ARP COFFEE Awards and Recognition">
-        <picture class="home-awards-hero-picture">
-            <img src="/assets/awards/arp-coffee-home-awards-hero.webp"
-                 alt="ARP COFFEE — GSB Smart Franchise และ DBD Franchise Program รุ่น 29"
-                 width="1672" height="869" fetchpriority="high" decoding="async">
-        </picture>
-        <div class="sr-only">
-            <h1>ARP COFFEE แฟรนไชส์กาแฟที่พร้อมเติบโตไปกับคุณ</h1>
-            <p>ARP COFFEE ได้รับรางวัล GSB Smart Franchise จากธนาคารออมสิน และผ่านการเข้าร่วม DBD Franchise Program รุ่นที่ 29 จากกรมพัฒนาธุรกิจการค้า</p>
-            <a href="/franchise/">สนใจเปิดแฟรนไชส์กับ ARP COFFEE</a>
+    <!-- Hero: real store background + editable Awards & Recognition UI -->
+    <header id="home" class="hero hero-proof">
+        <div class="hero-overlay"></div>
+        <div class="container hero-proof-grid">
+            <div class="hero-text hero-proof-copy fade-in-up">
+                <p class="eyebrow">CONNECT TO POSSIBILITY</p>
+                <h1>เริ่มต้นธุรกิจกาแฟ<br>ที่เชื่อมต่อทุกโอกาส<br><span class="highlight">ARP COFFEE</span></h1>
+                <p>กาแฟและชาไทยร่วมสมัย คุณภาพดี ดื่มง่าย พร้อมระบบแฟรนไชส์ที่ช่วยให้คุณเริ่มต้นและเติบโตได้อย่างมั่นใจ</p>
+                <div class="hero-buttons">
+                    <a href="#packages" class="btn-primary">ดูแพ็กเกจแฟรนไชส์</a>
+                    <a href="/about/" class="btn-secondary">ทำความรู้จักเรา</a>
+                </div>
+                <div class="hero-proof-summary" aria-label="รางวัลและการยอมรับของ ARP COFFEE">
+                    <span><i class="fas fa-award" aria-hidden="true"></i> GSB Smart Franchise</span>
+                    <span><i class="fas fa-certificate" aria-hidden="true"></i> DBD Franchise Program รุ่น 29</span>
+                </div>
+            </div>
+
+            <aside class="hero-proof-panel" aria-labelledby="hero-proof-title">
+                <div class="hero-proof-panel-head">
+                    <p class="hero-proof-kicker">AWARDS &amp; RECOGNITION</p>
+                    <h2 id="hero-proof-title">ความพร้อมของระบบที่ได้รับการยอมรับ</h2>
+                    <p>หลักฐานสำคัญที่สะท้อนการพัฒนาระบบแฟรนไชส์อย่างต่อเนื่อง</p>
+                </div>
+
+                <div class="hero-proof-card hero-proof-gsb">
+                    <div class="hero-proof-icon" aria-hidden="true"><i class="fas fa-trophy"></i></div>
+                    <div class="hero-proof-card-body">
+                        <span class="hero-proof-type">AWARD</span>
+                        <h3>GSB Smart Franchise</h3>
+                        <p>ARP COFFEE ได้รับรางวัล GSB Smart Franchise จากธนาคารออมสิน</p>
+                    </div>
+                </div>
+
+                <div class="hero-proof-card hero-proof-dbd">
+                    <a class="hero-proof-certificate" href="/assets/awards/dbd-franchise-program-29.pdf" target="_blank" rel="noopener" aria-label="เปิดประกาศเกียรติคุณ DBD Franchise Program รุ่น 29">
+                        <img src="/assets/awards/dbd-franchise-program-29.webp" alt="ประกาศเกียรติคุณ ARP COFFEE ผ่าน DBD Franchise Program รุ่น 29" width="1100" height="825" loading="eager" decoding="async">
+                    </a>
+                    <div class="hero-proof-card-body">
+                        <span class="hero-proof-type">RECOGNITION</span>
+                        <h3>DBD Franchise Program รุ่น 29</h3>
+                        <p>ผ่านการอบรมหลักสูตรการบริหารจัดการธุรกิจแฟรนไชส์ โดยกรมพัฒนาธุรกิจการค้า</p>
+                    </div>
+                </div>
+
+                <p class="hero-proof-footnote">รางวัลและเอกสารอ้างอิงใช้ข้อมูลจริงของ ARP COFFEE</p>
+            </aside>
         </div>
     </header>
 
