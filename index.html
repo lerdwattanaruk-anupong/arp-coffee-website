@@ -86,6 +86,7 @@
   ]
 }
     </script>
+    <link rel="preload" as="image" href="/assets/awards/arp-coffee-home-awards-hero.webp" type="image/webp" fetchpriority="high">
 </head>
 
 <body>
@@ -110,80 +111,19 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <div class="hero-text fade-in-up">
-                <p class="eyebrow">CONNECT TO POSSIBILITY</p>
-                <h1>เริ่มต้นธุรกิจกาแฟ<br>ที่เชื่อมต่อทุกโอกาส<br><span class="highlight">ARP COFFEE</span></h1>
-                <p>กาแฟและชาไทยร่วมสมัย คุณภาพดี ดื่มง่าย พร้อมระบบแฟรนไชส์ที่ช่วยให้คุณเริ่มต้นและเติบโตได้อย่างมั่นใจ
-                </p>
-                <div class="hero-buttons">
-                    <a href="#packages" class="btn-primary">ดูแพ็กเกจแฟรนไชส์</a>
-                    <a href="#about" class="btn-secondary">ทำความรู้จักเรา</a>
-                </div>
-            </div>
+    <!-- Integrated Hero + Awards & Recognition -->
+    <header id="home" class="home-awards-hero" aria-label="ARP COFFEE Awards and Recognition">
+        <picture class="home-awards-hero-picture">
+            <img src="/assets/awards/arp-coffee-home-awards-hero.webp"
+                 alt="ARP COFFEE — GSB Smart Franchise และ DBD Franchise Program รุ่น 29"
+                 width="1672" height="869" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="sr-only">
+            <h1>ARP COFFEE แฟรนไชส์กาแฟที่พร้อมเติบโตไปกับคุณ</h1>
+            <p>ARP COFFEE ได้รับรางวัล GSB Smart Franchise จากธนาคารออมสิน และผ่านการเข้าร่วม DBD Franchise Program รุ่นที่ 29 จากกรมพัฒนาธุรกิจการค้า</p>
+            <a href="/franchise/">สนใจเปิดแฟรนไชส์กับ ARP COFFEE</a>
         </div>
     </header>
-
-
-
-    <!-- Awards & Recognition Section -->
-    <section id="awards" class="awards-showcase" aria-labelledby="awards-title">
-        <div class="awards-glow awards-glow-left" aria-hidden="true"></div>
-        <div class="awards-glow awards-glow-right" aria-hidden="true"></div>
-        <div class="container awards-showcase-inner">
-            <div class="awards-heading text-center">
-                <div class="awards-monogram-wrap" aria-hidden="true">
-                    <img src="assets/awards/arp-monogram.jpg" alt="" width="100" height="100" loading="lazy" decoding="async">
-                </div>
-                <p class="section-kicker">AWARDS &amp; RECOGNITION</p>
-                <h2 id="awards-title" class="awards-title">ความสำเร็จที่สะท้อนการพัฒนา<br><span>ระบบแฟรนไชส์ ARP COFFEE</span></h2>
-                <p class="awards-intro">เราให้ความสำคัญกับการพัฒนาระบบ มาตรฐานการดำเนินงาน และความพร้อมในการเติบโตของธุรกิจอย่างต่อเนื่อง</p>
-            </div>
-
-            <div class="awards-feature-grid">
-                <article class="award-feature-card award-feature-gsb">
-                    <div class="award-shine" aria-hidden="true"></div>
-                    <div class="award-feature-copy">
-                        <span class="award-label"><i class="fas fa-trophy" aria-hidden="true"></i> AWARD</span>
-                        <p class="award-org">Government Savings Bank</p>
-                        <h3>GSB Smart<br>Franchise</h3>
-                        <p class="award-thai">ARP COFFEE ได้รับรางวัล <strong>GSB Smart Franchise</strong></p>
-                        <p class="award-description">อีกหนึ่งความสำเร็จที่สะท้อนถึงการพัฒนาระบบแฟรนไชส์และความพร้อมในการเติบโตอย่างเป็นระบบ</p>
-                    </div>
-                    <div class="award-emblem" aria-label="ARP COFFEE">
-                        <div class="award-emblem-ring">
-                            <img src="assets/awards/arp-monogram.jpg" alt="ARP Monogram" width="210" height="210" loading="lazy" decoding="async">
-                        </div>
-                        <span>CONNECT TO<br>POSSIBILITY</span>
-                    </div>
-                </article>
-
-                <article class="award-feature-card award-feature-dbd">
-                    <div class="award-certificate-frame">
-                        <a href="assets/awards/dbd-franchise-program-29.pdf" target="_blank" rel="noopener noreferrer" aria-label="เปิดประกาศเกียรติคุณ DBD Franchise Program รุ่น 29">
-                            <img src="assets/awards/dbd-franchise-program-29.webp" alt="ประกาศเกียรติคุณ ARP COFFEE ผ่านการอบรม DBD Franchise Program รุ่นที่ 29" width="1400" height="980" loading="lazy" decoding="async">
-                        </a>
-                    </div>
-                    <div class="award-feature-copy award-dbd-copy">
-                        <span class="award-label award-label-light"><i class="fas fa-certificate" aria-hidden="true"></i> RECOGNITION</span>
-                        <p class="award-org">กรมพัฒนาธุรกิจการค้า กระทรวงพาณิชย์</p>
-                        <h3>DBD Franchise<br>Program รุ่นที่ 29</h3>
-                        <p class="award-thai">ARP COFFEE ผ่านการอบรมหลักสูตร <strong>การบริหารจัดการธุรกิจแฟรนไชส์ (DBD Franchise Program) รุ่นที่ 29</strong></p>
-                        <a class="award-document-link" href="assets/awards/dbd-franchise-program-29.pdf" target="_blank" rel="noopener noreferrer">ดูประกาศเกียรติคุณจริง <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-                    </div>
-                </article>
-            </div>
-
-            <div class="awards-trust-line" aria-label="ARP COFFEE Awards and Recognition">
-                <span></span>
-                <p><strong>Connect To Possibility</strong> — พัฒนาระบบ สร้างมาตรฐาน และเติบโตอย่างมีคุณภาพ</p>
-                <span></span>
-            </div>
-        </div>
-    </section>
 
 
     <!-- About / Brand Story Section -->
