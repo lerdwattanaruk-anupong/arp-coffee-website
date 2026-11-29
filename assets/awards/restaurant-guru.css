@@ -1,0 +1,20 @@
+/* Scoped homepage recognition section */
+.rg-recognition{background:#F7F4EE;border-bottom:1px solid #DED1BD;padding:64px 0;color:#2F241F}
+.rg-inner{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.55fr);gap:clamp(24px,4vw,64px);align-items:center}
+.rg-kicker,.rg-year{color:#B44C2E;font-family:Kanit,sans-serif;font-size:.78rem;letter-spacing:.09em;font-weight:600;margin:0 0 10px}
+.rg-intro h2{font-family:Kanit,sans-serif;font-size:clamp(1.8rem,3vw,2.65rem);line-height:1.25;margin:0 0 14px;color:#2F241F}
+.rg-intro>p:not(.rg-kicker){font-family:Prompt,sans-serif;line-height:1.8;margin:0;color:#2F241F}
+.rg-rule{display:block;width:56px;height:3px;background:#E4572E;margin-top:24px}
+.rg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.rg-card{display:flex;flex-direction:column;min-width:0;padding:13px;border:1px solid #DED1BD;border-radius:16px;background:#F7F4EE;color:#2F241F;text-decoration:none;box-shadow:0 8px 24px rgba(47,36,31,.09);transition:transform .2s,border-color .2s}
+.rg-card:hover,.rg-card:focus-visible{transform:translateY(-3px);border-color:#B44C2E;color:#2F241F}
+.rg-card:focus-visible{outline:3px solid #B44C2E;outline-offset:3px}
+.rg-image{display:grid;place-items:center;aspect-ratio:5/4;background:#DED1BD;padding:6px;border:1px solid #9C8A7C;border-radius:6px;overflow:hidden}
+.rg-image img{display:block;width:100%;height:100%;object-fit:contain}
+.rg-card-body{padding:15px 3px 2px;display:flex;flex-direction:column;flex:1}
+.rg-card-body h3{font-family:Kanit,sans-serif;font-size:clamp(1.1rem,1.6vw,1.4rem);line-height:1.3;margin:0 0 6px;color:#2F241F}
+.rg-card-body>p:not(.rg-year){font-family:Prompt,sans-serif;font-size:.86rem;margin:0 0 16px;line-height:1.5}
+.rg-open{display:flex;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #DED1BD;color:#B44C2E;font-family:Kanit,sans-serif;font-weight:600;font-size:.88rem}
+@media(max-width:960px){.rg-inner{grid-template-columns:1fr}.rg-recognition{padding:48px 0}}
+@media(max-width:540px){.rg-grid{grid-template-columns:1fr}.rg-recognition{padding:36px 0}}
+@media(prefers-reduced-motion:reduce){.rg-card{transition:none}.rg-card:hover{transform:none}}
