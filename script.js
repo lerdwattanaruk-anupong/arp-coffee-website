@@ -7,6 +7,10 @@
 // 4) When a branch detail page is ready, add its URL in detailsUrl
 // See /BRANCH-UPDATE-GUIDE.md for a copy/paste example.
 // ============================================================
+// zh-Hant text lives in /assets/i18n/zh-hant.js (window.ARP_I18N); Thai stays the default.
+const ARP_I18N = window.ARP_I18N || {};
+const arpT = (key, thai) => (ARP_I18N.t && ARP_I18N.t[key]) || thai;
+
 const ARP_BRANCHES = [
     {
         slug: 'sv-square-rama-9',
@@ -66,20 +70,21 @@ document.addEventListener('DOMContentLoaded', () => {
             .replace(/"/g, '&quot;')
             .replace(/'/g, '&#039;');
 
-        branchGrid.innerHTML = ARP_BRANCHES.map(branch => {
+        branchGrid.innerHTML = ARP_BRANCHES.map(rawBranch => {
+            const branch = Object.assign({}, rawBranch, (ARP_I18N.branches && ARP_I18N.branches[rawBranch.slug]) || {});
             const imageBlock = branch.image
                 ? `<div class="branch-card-media"><img src="${escapeHtml(branch.image)}" alt="ARP COFFEE ${escapeHtml(branch.name)}" loading="lazy" decoding="async"></div>`
                 : `<div class="branch-card-media branch-card-placeholder" aria-hidden="true"><i class="fas fa-location-dot"></i><span>ARP COFFEE</span></div>`;
 
             const actions = [];
             if (branch.detailsUrl) {
-                actions.push(`<a class="branch-btn branch-btn-detail" href="${escapeHtml(branch.detailsUrl)}">ดูรายละเอียดสาขา</a>`);
+                actions.push(`<a class="branch-btn branch-btn-detail" href="${escapeHtml(branch.detailsUrl)}">${escapeHtml(arpT('branch.detail', 'ดูรายละเอียดสาขา'))}</a>`);
             }
             if (branch.mapUrl) {
-                actions.push(`<a class="branch-btn branch-btn-map" href="${escapeHtml(branch.mapUrl)}" target="_blank" rel="noopener noreferrer" aria-label="นำทางไป ${escapeHtml(branch.name)} ด้วย Google Maps"><i class="fas fa-location-arrow" aria-hidden="true"></i> นำทาง</a>`);
+                actions.push(`<a class="branch-btn branch-btn-map" href="${escapeHtml(branch.mapUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(arpT('branch.navAria', 'นำทางไป {name} ด้วย Google Maps').replace('{name}', branch.name))}"><i class="fas fa-location-arrow" aria-hidden="true"></i> ${escapeHtml(arpT('branch.nav', 'นำทาง'))}</a>`);
             }
             if (branch.contactUrl) {
-                actions.push(`<a class="branch-btn branch-btn-contact" href="${escapeHtml(branch.contactUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(branch.contactLabel || 'สอบถามข้อมูล')}</a>`);
+                actions.push(`<a class="branch-btn branch-btn-contact" href="${escapeHtml(branch.contactUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(branch.contactLabel || arpT('branch.ask', 'สอบถามข้อมูล'))}</a>`);
             }
 
             return `
@@ -242,9 +247,10 @@ document.addEventListener('DOMContentLoaded', () => {
             const gallery = activityGalleries[card.dataset.gallery];
             if (!gallery || !galleryDialog) return;
 
-            galleryTitle.textContent = gallery.title;
+            const galleryName = (ARP_I18N.galleries && ARP_I18N.galleries[card.dataset.gallery]) || gallery.title;
+            galleryTitle.textContent = galleryName;
             galleryImages.innerHTML = gallery.images.map((file, index) =>
-                `<img src="assets/events/${file}" alt="${gallery.title} ภาพที่ ${index + 1}" loading="lazy" decoding="async">`
+                `<img src="/assets/events/${file}" alt="${galleryName} ${arpT('gallery.photo', 'ภาพที่ {n}').replace('{n}', index + 1)}" loading="lazy" decoding="async">`
             ).join('');
             galleryDialog.hidden = false;
             document.body.style.overflow = 'hidden';
@@ -274,10 +280,10 @@ document.addEventListener('DOMContentLoaded', () => {
         // Keep the contact form aligned with the current franchise packages.
         if (packageSelect) {
             packageSelect.innerHTML = `
-                <option value="STARTER - 190,000 บาท">STARTER - 190,000 บาท</option>
-                <option value="SIZE M - 435,000 บาท">SIZE M - 435,000 บาท</option>
-                <option value="SIZE L - 650,000 บาท">SIZE L - 650,000 บาท</option>
-                <option value="ยังไม่แน่ใจ ต้องการคำปรึกษา">ยังไม่แน่ใจ ต้องการคำปรึกษา</option>
+                <option value="STARTER - 190,000 บาท">${arpT('opt.starter', 'STARTER - 190,000 บาท')}</option>
+                <option value="SIZE M - 435,000 บาท">${arpT('opt.m', 'SIZE M - 435,000 บาท')}</option>
+                <option value="SIZE L - 650,000 บาท">${arpT('opt.l', 'SIZE L - 650,000 บาท')}</option>
+                <option value="ยังไม่แน่ใจ ต้องการคำปรึกษา">${arpT('opt.unsure', 'ยังไม่แน่ใจ ต้องการคำปรึกษา')}</option>
             `;
         }
 
@@ -307,14 +313,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const packageName = packageSelect?.value || '';
 
             if (!name || !phone || !location) {
-                btn.innerHTML = '<i class="fas fa-exclamation-circle"></i> กรุณากรอกข้อมูลให้ครบ';
+                btn.innerHTML = '<i class="fas fa-exclamation-circle"></i> ' + arpT('form.incomplete', 'กรุณากรอกข้อมูลให้ครบ');
                 setTimeout(() => {
                     btn.innerHTML = originalText;
                 }, 2500);
                 return;
             }
 
-            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> กำลังส่งข้อมูล...';
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> ' + arpT('form.sending', 'กำลังส่งข้อมูล...');
             btn.style.opacity = '0.8';
             btn.disabled = true;
 
@@ -329,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         phone,
                         location,
                         packageName,
-                        message: '',
+                        message: ARP_I18N.lang ? `[${ARP_I18N.lang}]` : '',
                         website: honeypot.value
                     })
                 });
@@ -344,7 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 // The function is a no-op until the conversion label is added in /google-ads.js.
                 window.trackGoogleAdsFranchiseLead?.();
 
-                btn.innerHTML = '<i class="fas fa-check"></i> ส่งข้อมูลสำเร็จ!';
+                btn.innerHTML = '<i class="fas fa-check"></i> ' + arpT('form.ok', 'ส่งข้อมูลสำเร็จ!');
                 btn.style.backgroundColor = '#28a745';
                 btn.style.borderColor = '#28a745';
                 contactForm.reset();
@@ -358,7 +364,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }, 3000);
             } catch (error) {
                 console.error('Lead submission failed:', error);
-                btn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> ส่งไม่สำเร็จ กรุณาลองอีกครั้ง';
+                btn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> ' + arpT('form.fail', 'ส่งไม่สำเร็จ กรุณาลองอีกครั้ง');
                 btn.style.opacity = '1';
                 btn.disabled = false;
 

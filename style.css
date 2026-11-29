@@ -1568,3 +1568,19 @@ img {
 .k3d.k3d-nogl canvas, .k3d.k3d-nogl .k3d-bar { display: none; }
 .k3d.k3d-nogl .k3d-fallback { display: block; }
 @media (max-width: 576px) { .k3d canvas { height: 470px; } .k3d-bar button { padding: 8px 11px; font-size: .8rem; } }
+
+/* --- Language switcher + Traditional Chinese typography --- */
+.nav-links .lang-switch { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid rgba(47,36,31,.18); border-radius: 999px; background: rgba(255,255,255,.7); }
+.nav-links .lang-switch a { padding: 4px 11px; border-radius: 999px; font: 500 .82rem var(--font-body); line-height: 1.4; color: var(--dark); text-decoration: none; }
+.nav-links .lang-switch a[aria-current="page"] { background: var(--primary); color: var(--white); }
+.nav-links .lang-switch a:not([aria-current]):hover { background: var(--primary-light); }
+@media (max-width: 992px) { .nav-links .lang-switch { align-self: flex-start; margin: 6px 0; } }
+html[lang="zh-Hant"] body,
+html[lang="zh-Hant"] button,
+html[lang="zh-Hant"] input,
+html[lang="zh-Hant"] select,
+html[lang="zh-Hant"] textarea { font-family: var(--font-body), 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; line-height: 1.8; }
+html[lang="zh-Hant"] h1, html[lang="zh-Hant"] h2, html[lang="zh-Hant"] h3, html[lang="zh-Hant"] h4,
+html[lang="zh-Hant"] .section-title, html[lang="zh-Hant"] .btn-primary, html[lang="zh-Hant"] .btn-secondary { font-family: var(--font-heading), 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; letter-spacing: .01em; }
+html[lang="zh-Hant"] h1, html[lang="zh-Hant"] h2 { line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; }
+.zh-note { margin-top: 6px; font-size: .8rem; opacity: .75; }
