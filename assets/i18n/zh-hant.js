@@ -26,9 +26,9 @@ window.ARP_I18N = {
     /* keyed by branch slug in script.js (ARP_BRANCHES) */
     branches: {
         'sv-square-rama-9': {
-            name: 'SV Square 拉瑪九',
+            name: 'SV Square 拉瑪 9',
             province: '曼谷',
-            description: 'ARP COFFEE 位於曼谷拉瑪九區。',
+            description: 'ARP COFFEE 位於曼谷拉瑪 9 區。',
             contactLabel: '查看最新資訊'
         },
         'phetchaburi-union-tower': {
