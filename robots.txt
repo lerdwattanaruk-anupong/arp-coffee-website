@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arpcoffee.com/sitemap.xml
+Sitemap: https://www.arpcoffee.com/sitemap.xml

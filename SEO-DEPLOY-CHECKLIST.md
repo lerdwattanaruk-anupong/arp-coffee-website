@@ -14,17 +14,17 @@
 
 ## After deploy to Vercel
 1. Open these URLs and confirm HTTP 200:
-   - https://arpcoffee.com/
-   - https://arpcoffee.com/about/
-   - https://arpcoffee.com/franchise/
-   - https://arpcoffee.com/menu/
-   - https://arpcoffee.com/signature/khao-taen-latte/
-   - https://arpcoffee.com/branches/
-   - https://arpcoffee.com/robots.txt
-   - https://arpcoffee.com/sitemap.xml
+   - https://www.arpcoffee.com/
+   - https://www.arpcoffee.com/about/
+   - https://www.arpcoffee.com/franchise/
+   - https://www.arpcoffee.com/menu/
+   - https://www.arpcoffee.com/signature/khao-taen-latte/
+   - https://www.arpcoffee.com/branches/
+   - https://www.arpcoffee.com/robots.txt
+   - https://www.arpcoffee.com/sitemap.xml
 2. Re-test Security Headers. The `vercel.json` CSP was intentionally left unchanged.
 3. Google Search Console: add/verify `arpcoffee.com` as a Domain property (DNS verification is preferred).
-4. Submit sitemap: `https://arpcoffee.com/sitemap.xml`
+4. Submit sitemap: `https://www.arpcoffee.com/sitemap.xml`
 5. Use URL Inspection and request indexing for `/`, `/franchise/`, `/menu/`, `/about/`, `/branches/`.
 6. Validate structured data with Google Rich Results Test / Schema Markup Validator.
 
