@@ -181,7 +181,32 @@
                 <p class="fmt-note">ภาพทั้งหมดเป็นภาพประกอบแนวคิดการออกแบบ ร้านจริงอาจแตกต่างตามพื้นที่และข้อกำหนดของสถานที่ ค่าก่อสร้างและตกแต่งเป็นประมาณการ ไม่รวมอยู่ในแพ็กเกจแฟรนไชส์ ราคาจริงแตกต่างตามสภาพพื้นที่ ข้อกำหนดของผู้ให้เช่า และราคาก่อสร้างในแต่ละพื้นที่ รายละเอียดแพ็กเกจอ้างอิงใบเสนอราคาล่าสุด</p>
             </div>
         </section>
-        <section class="section-padding">
+        <section class="section-padding" id="kiosk-3d">
+            <div class="container">
+                <div class="section-header text-center">
+                    <p class="section-kicker">3D CONCEPT</p>
+                    <h2 class="section-title">Coffee Kiosk 3 × 3 ม. โมเดล 3 มิติ</h2>
+                    <p>ลากเพื่อหมุนดูรอบคีออสก์ ปรับมุมมอง เปิด/ปิดหลังคา และดูขนาดได้</p>
+                </div>
+                <div class="k3d" id="kiosk3d">
+                    <canvas tabindex="0" role="img" aria-label="โมเดล 3 มิติคีออสก์ ARP COFFEE ขนาด 3 x 3 เมตร ลากเพื่อหมุน ใช้ลูกศรบนคีย์บอร์ดเพื่อเปลี่ยนมุมมอง"></canvas>
+                    <span class="k3d-label">3.00 ม.</span><span class="k3d-label">3.00 ม.</span><span class="k3d-label">สูง 2.60 ม.</span>
+                    <div class="k3d-bar" role="toolbar" aria-label="ปรับมุมมองโมเดล">
+                        <button type="button" data-k3d="corner" aria-pressed="true">มุมเฉียง</button>
+                        <button type="button" data-k3d="front" aria-pressed="false">ด้านหน้า</button>
+                        <button type="button" data-k3d="side" aria-pressed="false">ด้านข้าง</button>
+                        <button type="button" data-k3d="top" aria-pressed="false">มุมสูง</button>
+                        <button type="button" data-k3d="roof" aria-pressed="false">ซ่อนหลังคา</button>
+                        <button type="button" data-k3d="dims" aria-pressed="false">แสดงขนาด</button>
+                        <button type="button" data-k3d="zoomin" aria-label="ซูมเข้า">+</button>
+                        <button type="button" data-k3d="zoomout" aria-label="ซูมออก">&minus;</button>
+                    </div>
+                    <p class="k3d-fallback">เบราว์เซอร์นี้แสดงโมเดล 3 มิติไม่ได้ ดูภาพตัวอย่างคีออสก์ด้านบนแทน</p>
+                </div>
+                <p class="fmt-note">โมเดลนี้เป็นแบบแนวคิด ใช้ดูรูปทรง สัดส่วน และโซนใช้งาน ไม่ใช่แบบก่อสร้าง ขนาดและรายละเอียดจริงขึ้นกับพื้นที่และข้อกำหนดของสถานที่</p>
+            </div>
+        </section>
+        <section class="section-padding bg-light">
             <div class="container">
                 <div class="section-header text-center"><p class="section-kicker">WHAT YOU GET</p><h2 class="section-title">ระบบสนับสนุนสำหรับการเปิดร้าน</h2></div>
                 <div class="seo-card-grid">
@@ -193,7 +218,7 @@
                 <div class="package-terms"><strong>Royalty Fee 2% จากยอดขายเครื่องดื่ม</strong><span aria-hidden="true">•</span><span>รายละเอียดแพ็กเกจและอุปกรณ์อ้างอิงข้อมูลล่าสุดจาก ARP COFFEE</span></div>
             </div>
         </section>
-        <section class="section-padding bg-light">
+        <section class="section-padding">
             <div class="container seo-process">
                 <div class="section-header text-center"><p class="section-kicker">START YOUR BRANCH</p><h2 class="section-title">ขั้นตอนเริ่มต้นแฟรนไชส์</h2></div>
                 <div class="seo-process-grid">
@@ -223,5 +248,6 @@
         </div>
     </footer>
     <script src="/script.js?v=5"></script>
+    <script src="/assets/kiosk3d/kiosk3d.js?v=1" defer></script>
 </body>
 </html>
