@@ -1517,3 +1517,40 @@ img {
     .hero-proof-card h3 { font-size: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { .hero-proof-card { transition: none; } .hero-proof-card:hover { transform: none; } }
+
+/* --- Franchise: store formats & investment --- */
+.fmt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: stretch; }
+.fmt-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid rgba(180,76,46,.15); border-radius: var(--radius); box-shadow: 0 8px 24px rgba(47,36,31,.06); overflow: hidden; }
+.fmt-card-wide { grid-column: 1 / -1; }
+.fmt-photo img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.fmt-card-wide .fmt-photo img { aspect-ratio: 21/9; }
+.fmt-thumbs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; margin-top: 4px; }
+.fmt-thumbs-3 { grid-template-columns: repeat(3, 1fr); }
+.fmt-thumbs img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.fmt-body { padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 16px; }
+.fmt-body h3 { color: var(--dark); font-size: 1.45rem; margin: 0; }
+.fmt-body h3 span { display: inline-block; margin-left: 8px; font-size: .95rem; font-weight: 400; color: var(--warm-taupe); }
+.fmt-fit { color: var(--coffee-brown); line-height: 1.8; margin: 0; }
+.fmt-price, .fmt-total { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; border-radius: 10px; background: var(--primary-light); }
+.fmt-price span, .fmt-total span { font-size: .85rem; color: var(--coffee-brown); }
+.fmt-price strong { font-family: var(--font-heading); font-size: 1.6rem; color: var(--primary); }
+.fmt-price small { font-size: .8rem; color: var(--gray); }
+.fmt-total strong { font-size: 1.05rem; color: var(--dark); }
+.fmt-total-main { background: var(--primary); }
+.fmt-total-main span { color: rgba(255,255,255,.85); }
+.fmt-total-main strong { font-family: var(--font-heading); font-size: 1.6rem; color: var(--white); }
+.fmt-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.fmt-table caption { text-align: left; font-weight: 600; color: var(--dark); padding-bottom: 8px; }
+.fmt-table th, .fmt-table td { padding: 10px 0; border-bottom: 1px solid var(--gray-light); text-align: left; font-weight: 400; color: var(--coffee-brown); }
+.fmt-table td { text-align: right; color: var(--dark); white-space: nowrap; padding-left: 16px; }
+.fmt-body .btn-primary { align-self: flex-start; text-align: center; margin-top: auto; }
+.fmt-note { margin: 28px auto 0; max-width: 900px; text-align: center; font-size: .85rem; line-height: 1.8; color: var(--gray); }
+@media (max-width: 992px) {
+    .fmt-grid { grid-template-columns: 1fr; }
+    .fmt-card-wide .fmt-photo img { aspect-ratio: 16/10; }
+}
+@media (max-width: 576px) {
+    .fmt-body { padding: 22px 20px 26px; }
+    .fmt-table td { white-space: normal; }
+    .fmt-body .btn-primary { align-self: stretch; }
+}
