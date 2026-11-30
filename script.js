@@ -204,6 +204,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Activity Galleries ---
     const activityGalleries = {
+        rich26: {
+            title: 'มหกรรมชี้ช่องรวย Franchise',
+            images: ['cc26-1.webp', 'cc26-2.webp', 'cc26-3.webp', 'cc26-4.webp', 'cc26-5.webp', 'cc26-6.webp', 'cc26-7.webp', 'cc26-8.webp', 'cc26-9.webp']
+        },
         tfbo: {
             title: 'TFBO 2026',
             images: ['tfbo-1.webp', 'tfbo-2.webp', 'tfbo-3.webp', 'tfbo-4.webp', 'tfbo-5.webp', 'tfbo-6.webp', 'tfbo-7.webp', 'tfbo-8.webp', 'tfbo-9.webp', 'tfbo-10.webp']

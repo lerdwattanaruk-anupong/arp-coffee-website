@@ -52,6 +52,7 @@ window.ARP_I18N = {
     },
     /* activity gallery titles (keys match data-gallery in index.html) */
     galleries: {
+        rich26: 'Chi Chong Ruay Franchise Expo',
         rich: 'Chi Chong Ruay Business Show',
         dbd29: 'DBD Batch 29'
     }
