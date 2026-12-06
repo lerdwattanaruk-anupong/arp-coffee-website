@@ -818,3 +818,5 @@
 }
 
 .catering-portfolio-card--wide .catering-portfolio-thumbs img:nth-child(2) { object-position: 50% 85%; }
+
+.catering-portfolio-note { color: var(--catering-taupe); font-size: .85rem; }
