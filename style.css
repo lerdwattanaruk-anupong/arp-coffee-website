@@ -1584,3 +1584,15 @@ html[lang="zh-Hant"] h1, html[lang="zh-Hant"] h2, html[lang="zh-Hant"] h3, html[
 html[lang="zh-Hant"] .section-title, html[lang="zh-Hant"] .btn-primary, html[lang="zh-Hant"] .btn-secondary { font-family: var(--font-heading), 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; letter-spacing: .01em; }
 html[lang="zh-Hant"] h1, html[lang="zh-Hant"] h2 { line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; }
 .zh-note { margin-top: 6px; font-size: .8rem; opacity: .75; }
+
+/* Brand history gallery (about) */
+.brand-history-grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 260px 260px; gap: 12px; margin-top: 28px; }
+.brand-history-grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; display: block; }
+.brand-history-grid .bh-tall { grid-row: 1 / span 2; }
+.brand-history-grid .bh-wide { grid-column: 2 / span 2; }
+@media (max-width: 700px) {
+    .brand-history-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .brand-history-grid .bh-tall { grid-row: auto; grid-column: 1 / -1; height: 380px; }
+    .brand-history-grid .bh-wide { grid-column: 1 / -1; height: 220px; }
+    .brand-history-grid img { height: 200px; }
+}
