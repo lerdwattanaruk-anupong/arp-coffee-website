@@ -804,3 +804,17 @@
         grid-template-columns: 1fr;
     }
 }
+
+.catering-portfolio-card--wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.catering-portfolio-card--wide .catering-portfolio-gallery { height: 100%; }
+
+@media (max-width: 900px) {
+    .catering-portfolio-card--wide { grid-template-columns: 1fr; }
+}
+
+.catering-portfolio-card--wide .catering-portfolio-thumbs img:nth-child(2) { object-position: 50% 85%; }
